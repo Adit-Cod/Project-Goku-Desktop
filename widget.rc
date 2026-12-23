@@ -1,0 +1,8 @@
+1 ICON "assets/goku.ico"
+2 RCDATA "assets/adult.mesh"
+3 WAVE "assets/chime.wav"
+4 WAVE "assets/salute.wav"
+5 WAVE "assets/boxing.wav"
+6 WAVE "assets/meditate.wav"
+7 WAVE "assets/charge.wav"
+8 WAVE "assets/blast.wav"
